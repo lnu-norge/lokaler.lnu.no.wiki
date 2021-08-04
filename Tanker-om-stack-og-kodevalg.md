@@ -1,9 +1,19 @@
+## Stack
+
 Stacken vår bestemmes neste ukene, og vil avhenge av hvem vi får inn og hva de kan bidra med - men foreløpig kan det se ut som vi: 
 - Bygger backend i Ruby on Rails eller tilsvarende rammeverk.
 - Enten bygger frontend i React et.al, basert på et API fra Rails,
 - eller bygger frontend mest mulig i Rails og kun skiller ut noen få ting til mer avansert javascript om det trengs.
 
-## Vi har noen mål for koden: 
+## Prinsipper
+
+### Mennesker foran kode
+
+Det viktigste for at lokaler.lnu.no skal bli vellykket sett med et kode-perspektiv, ikke bare nå i 2021 men fremover, er at vi klarer bygge et godt miljø rundt koden. 
+
+Derfor er det viktigste vi gjør å ta vare på de folka som vil være med å kode.
+
+Derfor vil også de som stiller opp ha stor innflytelse på stacken til kodebasen, og en av de viktigste momentene når vi skal bestemme stack for 0.1-versjonen er hvem vi har med oss som kan gjøre en innsats.
 
 ### Lesbar og enkel å bidra til 
 
@@ -17,7 +27,7 @@ Vi bruker standardløsningene så ofte som mulig, og avviker fra det kun til nø
 
 ### Utviklingshastighet over millisekunder reponstid
 
-Det skal være gøy å kode, og vi skal neppe ha millioner av brukere. Vi kan derfor prioritere utviklingshastighet over applikasjonens hastighet, og velge rammeverk som gjør det enkelt å lage ting - selv om det ikke er det raskeste på markedet.
+Det skal være gøy å kode, og vi skal neppe ha millioner av brukere. Vi kan derfor prioritere utviklingshastighet over applikasjonens hastighet, og velge rammeverk som gjør det enkelt å lage ting - selv om det ikke er den raskeste koden.
 
 ### Gleden kommer når folk bruker det
 
