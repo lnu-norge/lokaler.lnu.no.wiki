@@ -23,7 +23,9 @@ Vi kan og bør derfor bruke solide rammeverk med lang fartstid i stedet for å r
 
 Foreløpig tror vi at Rails er rett backend. Rails er stabilt, godt dokumentert, mulig å forstå, kommer til å være her om 10 år, og sannsynligvis det enkleste å bygge raskt i - men om vi får med oss noen som er ekspert på Laravel, Django, eller andre i samme sjanger så er det mulig vi går den veien!
 
-Vi bruker standardløsningene så ofte som mulig, og avviker fra det kun til nød. F.eks. bruker vi Rubocop i Rails for å sikre at formatering og kodestil er mest mulig lik mellom ulike programmerere - så det skal bli enklere å forstå for andre.Vi må rydde underveis og holde kodekvaliteten høy. Om vi griser til kodebasen vår, så går det ut over alle andre som skal bidra. God testdekning så vi vet alt fungerer, og så refaktorere til koden er ren og pen er derfor viktig.
+Vi bruker standardløsningene så ofte som mulig, og avviker fra det kun til nød. 
+
+Vi må rydde underveis og holde kodekvaliteten høy. F.eks. bruker vi Rubocop i Rails for å sikre at formatering og kodestil er mest mulig lik mellom ulike programmerere - så det skal bli enklere å forstå for andre. Om vi griser til kodebasen vår, så går det ut over alle andre som skal bidra. God testdekning så vi vet alt fungerer, og så refaktorere til koden er ren og pen er derfor viktig.
 
 ### Utviklingshastighet over millisekunder reponstid
 
