@@ -1,9 +1,9 @@
 ## Stack
 
 Stacken vår bestemmes neste ukene, og vil avhenge av hvem vi får inn og hva de kan bidra med - men foreløpig kan det se ut som vi: 
-- Bygger backend i Ruby on Rails eller tilsvarende rammeverk.
-- Enten bygger frontend i React et.al, basert på et API fra Rails,
-- eller bygger frontend mest mulig i Rails og kun skiller ut noen få ting til mer avansert javascript om det trengs.
+- Bygger backend i et rammeverk som prioriterer utviklerhastighet, som Ruby on Rails eller tilsvarende.
+- Enten bygger frontend i React et.al, basert på et API fra backend,
+- eller bygger frontend mest mulig i et fullstack rammeverk og kun skiller ut noen få ting til mer avansert javascript om det trengs.
 
 ## Prinsipper
 
